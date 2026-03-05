@@ -1,0 +1,19 @@
+name: "GitHub - New Issue"
+description: "Triggers when a new issue is created in a repository"
+service: github
+is_polling: false
+parameters:
+  repository: ""
+trigger_data:
+  repository.full_name: ""
+  repository.name: ""
+  repository: ""
+  issue.number: 0
+  issue.title: ""
+  issue.body: ""
+  issue.url: ""
+  issue.state: ""
+  issue.user.login: ""
+  sender.login: ""
+  sender: ""
+  label: ""

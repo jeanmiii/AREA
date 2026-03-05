@@ -1,0 +1,12 @@
+name: "GitHub - Create Issue"
+key: "create_issue"
+description: "Creates a new issue in a GitHub repository"
+service: github
+url: "https://api.github.com/repos/{owner}/{repo}/issues"
+parameters:
+  owner: ""
+  repo: ""
+  title: ""
+  body: ""
+  labels: []
+  assignees: []
